@@ -1,0 +1,94 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Команда | ITSDK</title>
+    <link rel="stylesheet" href="{% static 'aiymka/css/style.css' %}">
+</head>
+<body>
+
+<nav>
+    <a href="{% url 'index' %}">Басты бет</a>
+    <a href="{% url 'about' %}">Мен туралы</a>
+</nav>
+
+<div class="container">
+
+    <h1>Our Team</h1>
+    <div class="accent-line"></div>
+
+    <p class="description">
+        ITSDK is a close-knit team of eight motivated students united by a shared vision
+        and responsibility for faculty initiatives. The team is led by the Student Dean
+        of the Faculty and supported by active members who bring ideas to life and
+        strengthen student collaboration.
+    </p>
+
+    <!-- TEAM CREDITS -->
+    <div class="team-credits">
+
+        <h3>Team ITSDK</h3>
+
+        <div class="credit-item">
+            <strong>Нуржан</strong>
+            <span class="role">Student Dean of the Faculty</span>
+        </div>
+
+        <div class="credit-item">
+            <strong>Тлегенова Айым</strong>
+            <span class="role">Deputy</span>
+        </div>
+
+        <div class="credit-item">
+            <strong>Хаджымұрат Аида</strong>
+            <span class="role">Secretaryr</span>
+        </div>
+
+        <div class="credit-item">
+            <strong>Аскерова Амир</strong>
+            <span class="role">Specialist</span>
+        </div>
+
+        <div class="credit-item">
+            <strong>Рысбай Балтабай</strong>
+            <span class="role">Deputyr</span>
+        </div>
+
+        <div class="credit-item">
+            <strong>Сапарбек Ақбота</strong>
+            <span class="role">СММ</span>
+        </div>
+
+        <div class="credit-item">
+            <strong>Кәдірбаев Ерасыл</strong>
+            <span class="role">Team member</span>
+        </div>
+
+        <div class="credit-item">
+            <strong>Серикбаев Мансур</strong>
+            <span class="role">Team member</span>
+        </div>
+
+    </div>
+
+    <!-- PHOTOS -->
+    <div class="team-photos">
+    <a href="{% url 'photo_detail' 1 %}">
+        <img src="{% static 'aiymka/comand2.jpeg' %}" alt="Команда 1">
+    </a>
+    <a href="{% url 'photo_detail' 2 %}">
+        <img src="{% static 'aiymka/comand.jpeg' %}" alt="Команда 2">
+    </a>
+    <a href="{% url 'photo_detail' 3 %}">
+        <img src="{% static 'aiymka/comand.jpeg' %}" alt="Команда 3">
+    </a>
+</div>
+</div>
+
+<footer>
+    <p>ITSDK · Team page</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>aiymkiiin портфолиосы</title>
+    <link rel="stylesheet" href="{% static 'aiymka/css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>ITSDK</h1>
+    <nav>
+        <a href="index.html">Басты бет</a>
+        <a href="{% url 'about' %}"> Мен туралы</a>
+        <a href="{% url 'projects' %}">Команда</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Powered by teamwork and big ideas. We help create projects that move our faculty forward.</h2>
+        <div class="accent-line"></div>
+        <p class="subtitle">Student community · Creative projects · Faculty IT</p>
+        <p><strong>ITSDK</strong></p>
+
+        <div class="photo-box">
+            <img src="{% static 'aiymka/comand.jpeg' %}" alt="Команда">
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Тлегенова Айым портфолио</p>
+    <p>Тел. 87719048500</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мен туралы | ITSDK</title>
+    <link rel="stylesheet" href="{% static 'aiymka/css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>ITSDK</h1>
+    <nav>
+        <a href="{% url 'index' %}">Басты бет</a>
+        <a href="{% url 'about' %}">Мен туралы</a>
+        <a href="{% url 'projects' %}">Команда</a>
+    </nav>
+</header>
+
+<main>
+    <div class="profile-card">
+
+        <img src="{% static 'aiymka/aiym.jpeg' %}" alt="Айым" class="profile-img">
+
+        <h2>Айым Тлегенова</h2>
+        <div class="accent-line"></div>
+
+        <div class="info">
+            <div>20 years</div>
+            <div>3 курс</div>
+            <div>+7 707 123 4567</div>
+        </div>
+
+        <p class="bio">
+            Креативті команданың мүшесі. Біз факультетімізге нақты әсер ететін жобаларды әзірлейміз және жүзеге асырамыз. 
+            Маған командада жұмыс істеу және жаңа идеяларды өмірге әкелу ұнайды.
+        </p>
+
+    </div>
+</main>
+
+<footer>
+    <p>Тлегенова Айым портфолио</p>
+    <p>Тел. 87719048500</p>
+</footer>
+
+</body>
+</html>

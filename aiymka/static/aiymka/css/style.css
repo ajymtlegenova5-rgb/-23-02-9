@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    background-color: #1A263C;
+    color: white;
+}
+header {
+    background-color: #F5F5F5;
+    padding: 20px;
+    color: black;
+}
+nav {
+    background-color: #F5F5F5;
+    padding: 15px 30px;
+}
+
+nav a {
+    color: #1A263C;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+main {
+    padding: 40px 20px;
+}
+.accent-line {
+    width: 80px;
+    height: 3px;
+    background-color: #D4AF37;
+    margin: 20px 0;
+}
+.subtitle {
+    color: #B0B7C3;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+.photo-box {
+    display: inline-block;
+    padding: 10px;
+    border: 2px solid #D4AF37;
+    margin-top: 20px;
+}
+
+.photo-box img {
+    width: 600px;
+}
+.container {
+    padding: 50px 30px;
+}
+
+.description {
+    color: #B0B7C3;
+    max-width: 650px;
+    line-height: 1.6;
+    margin-bottom: 50px;
+}
+
+.team-credits {
+    margin-bottom: 60px;
+    padding-left: 20px;
+    border-left: 3px solid #D4AF37;
+    max-width: 400px;
+}
+
+.credit-item {
+    margin-bottom: 16px;
+}
+
+.role {
+    color: #B0B7C3;
+    font-size: 14px;
+}
+
+.team-photos {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.team-photos img {
+    width: 220px;
+    border: 3px solid #D4AF37;
+    padding: 8px;
+}
+
+.profile-card {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 40px;
+    border: 2px solid #D4AF37;
+    text-align: center;
+}
+
+.profile-img {
+    width: 200px;
+    border-radius: 50%;
+    border: 2px solid #D4AF37;
+    margin-bottom: 20px;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 25px 0;
+}
+
+.bio {
+    color: #B0B7C3;
+    line-height: 1.7;
+}
+
+
+footer {
+    background-color: #1A263C;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
